@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GOOD TUTOR</title>
+
+    <style>
+        body {
+            margin: 0px;
+        }
+        video{
+            width: 100%;
+        }
+
+        .video_holder {
+            background: #040303;
+        }
+        .button_holder {
+            background-color: #37ff00;
+            height: 100px;
+        }
+        .bottom{
+            width:50px;
+            height:50px;
+            background-color: #0066ff;
+            margin-left:2px;
+            float:left;
+        }
+        .bottom_marker {
+            background-color: #d6bc67;
+            width: 20px;
+            height: 20px;
+        }
+    </style>
+
+
+    <script>
+        function init() {
+            var bottom_marker = document.getElementById("bottom_marker");
+            bottom_marker.onclick = function() {
+
+                var video_landscape = document.getElementById("video_landscape");
+                video_landscape.play();
+            }
+
+            var stop_Button=document.getElementById("stop_Button");
+            stop_Button.onclick = function() {
+                var video_landscape = document.getElementById("video_landscape");
+                video_landscape.pause();
+            }
+
+        }
+    </script>
+
+
+</head>
+
+<body onload="init()">
+
+<div class="video_holder">
+    <video width="320" height="240" loop id="video_landscape">
+        <source src="videos/1.mp4" type="video/mp4">
+    </video>
+
+</div>
+
+<div class="button_holder">
+    <div class="bottom">
+        <div class="bottom_marker" id="bottom_marker"></div>
+    </div>
+
+    <div class="bottom" id="stop_Button">
+    </div>
+</div>
+
+JOHN IS A VERY GOOD TUTOR!
+<A href="index.html">home</A>
+</body>
+</html>
